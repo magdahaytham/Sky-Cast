@@ -3,14 +3,6 @@
 Skycast shows the current weather, a 24-hour outlook and a 7-day forecast for any city in the world.
 Data comes from the free [Open-Meteo](https://open-meteo.com) API (no API key needed).
 
-## Screenshots
-
-| Onboarding | Home  | Day details | Search | Favorites | Settings (dark) |
-| ---------- | ----- | ----------- | ------ | --------- | --------------- |
-| _add_      | _add_ | _add_       | _add_  | _add_     | _add_           |
-
-> Put your screenshots in `screenshots/` and link them here.
-
 ## Features
 
 - Onboarding form with validation (name is saved locally)
