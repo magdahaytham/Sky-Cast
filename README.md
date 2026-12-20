@@ -5,9 +5,9 @@ Data comes from the free [Open-Meteo](https://open-meteo.com) API (no API key ne
 
 ## Screenshots
 
-| Onboarding | Home | Day details | Search | Favorites | Settings (dark) |
-|---|---|---|---|---|---|
-| _add_ | _add_ | _add_ | _add_ | _add_ | _add_ |
+| Onboarding | Home  | Day details | Search | Favorites | Settings (dark) |
+| ---------- | ----- | ----------- | ------ | --------- | --------------- |
+| _add_      | _add_ | _add_       | _add_  | _add_     | _add_           |
 
 > Put your screenshots in `screenshots/` and link them here.
 
@@ -23,11 +23,11 @@ Data comes from the free [Open-Meteo](https://open-meteo.com) API (no API key ne
 
 ## Packages
 
-| Package | Why |
-|---|---|
-| `flutter_riverpod` | State management (preferred choice) |
-| `go_router` | Navigation, data passing, route guard |
-| `dio` | HTTP client for the Open-Meteo REST API |
+| Package              | Why                                                     |
+| -------------------- | ------------------------------------------------------- |
+| `flutter_riverpod`   | State management (preferred choice)                     |
+| `go_router`          | Navigation, data passing, route guard                   |
+| `dio`                | HTTP client for the Open-Meteo REST API                 |
 | `shared_preferences` | Local storage (name, theme, unit, last city, favorites) |
 
 ## Architecture & state flow
@@ -53,14 +53,14 @@ Widgets contain no networking or storage code.
 
 ## Navigation (go_router)
 
-| Route | Screen |
-|---|---|
-| `/onboarding` | OnboardingScreen |
-| `/` | HomeScreen |
-| `/search` | SearchScreen |
-| `/favorites` | FavoritesScreen |
-| `/settings` | SettingsScreen |
-| `/day` | DayDetailsScreen (receives a `DailyForecast` through `extra`) |
+| Route         | Screen                                                        |
+| ------------- | ------------------------------------------------------------- |
+| `/onboarding` | OnboardingScreen                                              |
+| `/`           | HomeScreen                                                    |
+| `/search`     | SearchScreen                                                  |
+| `/favorites`  | FavoritesScreen                                               |
+| `/settings`   | SettingsScreen                                                |
+| `/day`        | DayDetailsScreen (receives a `DailyForecast` through `extra`) |
 
 **Route guard:** the global `redirect` sends users to `/onboarding` until a name is saved, and away from it once saved.
 `refreshListenable` re-evaluates the guard when the user logs in/out from Settings.
